@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Builds
+dist/
+build/
+.next/
+out/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Mobile
+android/.gradle/
+android/local.properties
+android/app/build/
+ios/.build/
+ios/DerivedData/
+*.xcuserstate
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
